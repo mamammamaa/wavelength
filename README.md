@@ -75,3 +75,10 @@ python -m streamlit run App/app.py
 [Spotify Tracks Dataset — Maharshi Pandya](https://www.kaggle.com/datasets/maharshipandya/-spotify-tracks-dataset)
 
 The derived database is distributed under the [Open Database License v1.0](https://opendatacommons.org/licenses/odbl/1-0/). See [dataset attribution and licensing](Data/LICENSE.md) for further details.
+
+## Try It Yourself
+
+[Launch the interactive application](https://same-wavelength.streamlit.app/)
+
+Search your favourite song and discover its musical
+profile and explore similar tracks!
